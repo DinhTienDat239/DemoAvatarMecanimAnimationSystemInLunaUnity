@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: e6c1f074744794117940aaa0ad5f6e2b
+timeCreated: 1510056906
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 105903
+  packageName: Santa's Elves
+  packageVersion: 1.0
+  assetPath: Assets/BitGem/Santas_Elfs/Prefabs/elf_girl.prefab
+  uploadId: 214848

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 1691e42dac41f4dc5afba62e8ac70e26
+timeCreated: 1510056917
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 105903
+  packageName: Santa's Elves
+  packageVersion: 1.0
+  assetPath: Assets/BitGem/Santas_Elfs/Prefabs/elf.prefab
+  uploadId: 214848

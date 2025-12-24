@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: ec7db2b18a6bd4c5ebc192f5d19391b6
+timeCreated: 1510055405
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 105903
+  packageName: Santa's Elves
+  packageVersion: 1.0
+  assetPath: Assets/BitGem/Santas_Elfs/Models/Materials/elf_texture.mat
+  uploadId: 214848

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 8a0a846984a7047f69123e6ee2118b0c
+timeCreated: 1510056910
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 105903
+  packageName: Santa's Elves
+  packageVersion: 1.0
+  assetPath: Assets/BitGem/Santas_Elfs/Prefabs/elf_girl_blackhair.prefab
+  uploadId: 214848

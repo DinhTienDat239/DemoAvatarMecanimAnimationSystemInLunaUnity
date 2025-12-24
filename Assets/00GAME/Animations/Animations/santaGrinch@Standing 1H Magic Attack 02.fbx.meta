@@ -1,0 +1,797 @@
+fileFormatVersion: 2
+guid: 718ed631f748da44a8e08f7ea8f72716
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Standing 1H Magic Attack 02
+      takeName: mixamo.com
+      internalID: -203655887218126122
+      firstFrame: 0
+      lastFrame: 66
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: Grinch:Hips
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:LeftUpLeg
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:RightUpLeg
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:LeftLeg
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:RightLeg
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:LeftFoot
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:RightFoot
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:Spine
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:Spine1
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:Neck
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:Head
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:LeftShoulder
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:RightShoulder
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:LeftArm
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:RightArm
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:LeftForeArm
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:RightForeArm
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:LeftHand
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:RightHand
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:LeftToeBase
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:RightToeBase
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:LeftHandThumb1
+      humanName: Left Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:LeftHandThumb2
+      humanName: Left Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:LeftHandThumb3
+      humanName: Left Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:LeftHandIndex1
+      humanName: Left Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:LeftHandIndex2
+      humanName: Left Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:LeftHandIndex3
+      humanName: Left Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:LeftHandMiddle1
+      humanName: Left Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:LeftHandMiddle2
+      humanName: Left Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:LeftHandMiddle3
+      humanName: Left Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:LeftHandRing1
+      humanName: Left Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:LeftHandRing2
+      humanName: Left Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:LeftHandRing3
+      humanName: Left Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:RightHandThumb1
+      humanName: Right Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:RightHandThumb2
+      humanName: Right Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:RightHandThumb3
+      humanName: Right Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:RightHandIndex1
+      humanName: Right Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:RightHandIndex2
+      humanName: Right Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:RightHandIndex3
+      humanName: Right Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:RightHandMiddle1
+      humanName: Right Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:RightHandMiddle2
+      humanName: Right Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:RightHandMiddle3
+      humanName: Right Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:RightHandRing1
+      humanName: Right Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:RightHandRing2
+      humanName: Right Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:RightHandRing3
+      humanName: Right Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Grinch:Spine2
+      humanName: UpperChest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: santaGrinch@Standing 1H Magic Attack 02(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:Hips
+      parentName: santaGrinch@Standing 1H Magic Attack 02(Clone)
+      position: {x: 0.000028849765, y: 0.005603099, z: 0.000000321666}
+      rotation: {x: -0.13736047, y: 0.014999577, z: -0.045110215, w: 0.9893797}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:Spine
+      parentName: Grinch:Hips
+      position: {x: -0, y: 0.0012129999, z: 0.000013999999}
+      rotation: {x: 0.103128076, y: -0.0032984114, z: 0.022875696, w: 0.99439955}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:Spine1
+      parentName: Grinch:Spine
+      position: {x: -0, y: 0.001415, z: 0}
+      rotation: {x: 0.07343991, y: -0.0032738666, z: 0.04867346, w: 0.99610585}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:Spine2
+      parentName: Grinch:Spine1
+      position: {x: -0, y: 0.001617, z: 0}
+      rotation: {x: 0.07363511, y: -0.0032845887, z: 0.04866874, w: 0.9960916}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:Neck
+      parentName: Grinch:Spine2
+      position: {x: -0, y: 0.0018189999, z: 0}
+      rotation: {x: -0.059388023, y: -0.07814256, z: -0.019946503, w: 0.9949719}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:Head
+      parentName: Grinch:Neck
+      position: {x: -0, y: 0.001646, z: -0.000062}
+      rotation: {x: -0.05371897, y: -0.078027666, z: -0.020391298, w: 0.99529403}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:HeadTop_End
+      parentName: Grinch:Head
+      position: {x: -0, y: 0.0062969998, z: -0.000236}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftShoulder
+      parentName: Grinch:Spine2
+      position: {x: -0.00037300002, y: 0.001534, z: 0}
+      rotation: {x: 0.54283935, y: -0.42185012, z: 0.5277487, w: 0.49884796}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftArm
+      parentName: Grinch:LeftShoulder
+      position: {x: -0, y: 0.00092699996, z: 0}
+      rotation: {x: -0.1255817, y: 0.13318034, z: 0.021589868, w: 0.9828663}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftForeArm
+      parentName: Grinch:LeftArm
+      position: {x: -0, y: 0.001914, z: 0}
+      rotation: {x: -0.031839922, y: 0.015611567, z: -0.020708045, w: 0.9991565}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftHand
+      parentName: Grinch:LeftForeArm
+      position: {x: -0, y: 0.002218, z: 0}
+      rotation: {x: -0.06643066, y: -0.110153764, z: -0.057595525, w: 0.9900182}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftHandThumb1
+      parentName: Grinch:LeftHand
+      position: {x: 0.000231, y: 0.000443, z: 0.000066}
+      rotation: {x: 0.027669532, y: -0.032651436, z: -0.39160368, w: 0.9191381}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftHandThumb2
+      parentName: Grinch:LeftHandThumb1
+      position: {x: -0.000027999999, y: 0.00040199998, z: 0}
+      rotation: {x: 0.0024045645, y: 0.07070307, z: 0.076373056, w: 0.99456656}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftHandThumb3
+      parentName: Grinch:LeftHandThumb2
+      position: {x: 0.0000050000003, y: 0.00038199997, z: 0}
+      rotation: {x: -0.016825112, y: -0.012219016, z: 0.042274006, w: 0.9988897}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftHandThumb4
+      parentName: Grinch:LeftHandThumb3
+      position: {x: 0.000022, y: 0.00035, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftHandIndex1
+      parentName: Grinch:LeftHand
+      position: {x: 0.00026499998, y: 0.001181, z: 0.0000050000003}
+      rotation: {x: -0.09311829, y: -0.11699695, z: -0.01901713, w: 0.9885742}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftHandIndex2
+      parentName: Grinch:LeftHandIndex1
+      position: {x: -0.000001, y: 0.0004, z: 0}
+      rotation: {x: 0.02980021, y: 0.0022046703, z: 0.0022975614, w: 0.9995508}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftHandIndex3
+      parentName: Grinch:LeftHandIndex2
+      position: {x: 0.000001, y: 0.000381, z: 0}
+      rotation: {x: 0.02927954, y: 0.0018637357, z: -0.0015777801, w: 0.99956834}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftHandIndex4
+      parentName: Grinch:LeftHandIndex3
+      position: {x: -0, y: 0.000355, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftHandMiddle1
+      parentName: Grinch:LeftHand
+      position: {x: 0.000008, y: 0.001241, z: -0.00003}
+      rotation: {x: -0.00422713, y: -0.07405303, z: -0.003537312, w: 0.9972391}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftHandMiddle2
+      parentName: Grinch:LeftHandMiddle1
+      position: {x: 0.000001, y: 0.00042899998, z: 0}
+      rotation: {x: 0.030339662, y: -0.0006263477, z: -0.0033417495, w: 0.9995339}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftHandMiddle3
+      parentName: Grinch:LeftHandMiddle2
+      position: {x: -0.000002, y: 0.000399, z: 0}
+      rotation: {x: 0.024281997, y: -0.0029195063, z: 0.0037225487, w: 0.99969393}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftHandMiddle4
+      parentName: Grinch:LeftHandMiddle3
+      position: {x: 0.000001, y: 0.000377, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftHandRing1
+      parentName: Grinch:LeftHand
+      position: {x: -0.00027299998, y: 0.001242, z: 0.000011}
+      rotation: {x: 0.065469034, y: -0.049536448, z: 0.019749813, w: 0.99642867}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftHandRing2
+      parentName: Grinch:LeftHandRing1
+      position: {x: 0.000003, y: 0.00037099997, z: 0}
+      rotation: {x: 0.03024133, y: 0.000120729135, z: -0.009820139, w: 0.99949443}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftHandRing3
+      parentName: Grinch:LeftHandRing2
+      position: {x: -0.000004, y: 0.00035, z: 0}
+      rotation: {x: 0.025243327, y: -0.00036928713, z: 0.008997377, w: 0.9996408}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftHandRing4
+      parentName: Grinch:LeftHandRing3
+      position: {x: 0.000002, y: 0.000327, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightShoulder
+      parentName: Grinch:Spine2
+      position: {x: 0.00037300002, y: 0.001534, z: 0.000006}
+      rotation: {x: 0.62921953, y: 0.323241, z: -0.5550049, w: 0.4376845}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightArm
+      parentName: Grinch:RightShoulder
+      position: {x: -0, y: 0.00092699996, z: 0}
+      rotation: {x: -0.13198088, y: -0.3115509, z: -0.03190697, w: 0.9404781}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightForeArm
+      parentName: Grinch:RightArm
+      position: {x: -0, y: 0.001914, z: 0}
+      rotation: {x: -0.026991295, y: -0.119197756, z: 0.011272227, w: 0.99243957}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightHand
+      parentName: Grinch:RightForeArm
+      position: {x: -0, y: 0.0022149999, z: 0}
+      rotation: {x: -0.048958506, y: -0.18126419, z: 0.045884565, w: 0.9811427}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightHandThumb1
+      parentName: Grinch:RightHand
+      position: {x: -0.00023499998, y: 0.000431, z: 0.000068}
+      rotation: {x: 0.2205295, y: 0.1282096, z: 0.32552174, w: 0.91047496}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightHandThumb2
+      parentName: Grinch:RightHandThumb1
+      position: {x: 0.000038, y: 0.000395, z: 0}
+      rotation: {x: 0.0005097238, y: -0.07233397, z: -0.051162925, w: 0.9960673}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightHandThumb3
+      parentName: Grinch:RightHandThumb2
+      position: {x: 0.000027999999, y: 0.00042399997, z: 0}
+      rotation: {x: -0.013013385, y: 0.0121908635, z: -0.14936191, w: 0.98862183}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightHandThumb4
+      parentName: Grinch:RightHandThumb3
+      position: {x: -0.000066, y: 0.000396, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightHandIndex1
+      parentName: Grinch:RightHand
+      position: {x: -0.000256, y: 0.0011969999, z: 0.0000069999996}
+      rotation: {x: -0.068888426, y: 0.15948302, z: 0.06522784, w: 0.9826316}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightHandIndex2
+      parentName: Grinch:RightHandIndex1
+      position: {x: 0.000001, y: 0.000396, z: 0}
+      rotation: {x: 0.03569014, y: -0.0014907115, z: -0.0030541974, w: 0.99935716}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightHandIndex3
+      parentName: Grinch:RightHandIndex2
+      position: {x: -0.000001, y: 0.00037199998, z: 0}
+      rotation: {x: 0.033353243, y: -0.0011306766, z: 0.0011051351, w: 0.9994424}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightHandIndex4
+      parentName: Grinch:RightHandIndex3
+      position: {x: -0, y: 0.00035100002, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightHandMiddle1
+      parentName: Grinch:RightHand
+      position: {x: -0.000016, y: 0.0012899999, z: -0.000043}
+      rotation: {x: -0.058044244, y: 0.036597084, z: 0.027168356, w: 0.99727297}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightHandMiddle2
+      parentName: Grinch:RightHandMiddle1
+      position: {x: -0.000001, y: 0.000417, z: 0}
+      rotation: {x: 0.031707, y: 0.002281107, z: 0.004328833, w: 0.9994853}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightHandMiddle3
+      parentName: Grinch:RightHandMiddle2
+      position: {x: 0.000003, y: 0.000401, z: 0}
+      rotation: {x: 0.02660087, y: 0.004373598, z: -0.0064002774, w: 0.9996161}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightHandMiddle4
+      parentName: Grinch:RightHandMiddle3
+      position: {x: -0.000002, y: 0.000374, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightHandRing1
+      parentName: Grinch:RightHand
+      position: {x: 0.000272, y: 0.00133, z: 0.000004}
+      rotation: {x: 0.026876515, y: -0.06828249, z: -0.06544744, w: 0.9951542}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightHandRing2
+      parentName: Grinch:RightHandRing1
+      position: {x: -0.000002, y: 0.00034, z: 0}
+      rotation: {x: 0.032046977, y: 0.0011213495, z: 0.00875135, w: 0.9994475}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightHandRing3
+      parentName: Grinch:RightHandRing2
+      position: {x: 0.000004, y: 0.00033100002, z: 0}
+      rotation: {x: 0.028820725, y: 0.0022633334, z: -0.009830785, w: 0.9995337}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightHandRing4
+      parentName: Grinch:RightHandRing3
+      position: {x: -0.000002, y: 0.000312, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftUpLeg
+      parentName: Grinch:Hips
+      position: {x: -0.000767, y: -0.000675, z: -0.000024}
+      rotation: {x: -0.17985119, y: -0.040454723, z: 0.9816121, w: 0.04954477}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftLeg
+      parentName: Grinch:LeftUpLeg
+      position: {x: -0, y: 0.002742, z: 0}
+      rotation: {x: -0.31635398, y: -0.054608822, z: 0.06993084, w: 0.9444828}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftFoot
+      parentName: Grinch:LeftLeg
+      position: {x: -0, y: 0.0018379999, z: 0}
+      rotation: {x: 0.74245095, y: 0.053906932, z: -0.029706083, w: 0.6670669}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftToeBase
+      parentName: Grinch:LeftFoot
+      position: {x: -0, y: 0.001921, z: 0}
+      rotation: {x: 0.31107676, y: 0.041432243, z: -0.02598251, w: 0.9491257}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:LeftToe_End
+      parentName: Grinch:LeftToeBase
+      position: {x: -0, y: 0.00071, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightUpLeg
+      parentName: Grinch:Hips
+      position: {x: 0.000767, y: -0.000675, z: -0.000015}
+      rotation: {x: 0.17557226, y: -0.014839165, z: 0.97498465, w: -0.13549577}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightLeg
+      parentName: Grinch:RightUpLeg
+      position: {x: -0, y: 0.002743, z: 0}
+      rotation: {x: -0.32978868, y: 0.053032275, z: 0.012813771, w: 0.942477}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightFoot
+      parentName: Grinch:RightLeg
+      position: {x: -0, y: 0.0018359999, z: 0}
+      rotation: {x: 0.73408866, y: -0.07815535, z: -0.068313524, w: 0.67107296}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightToeBase
+      parentName: Grinch:RightFoot
+      position: {x: -0, y: 0.001892, z: 0}
+      rotation: {x: 0.31626397, y: -0.038695525, z: 0.0235289, w: 0.9475897}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Grinch:RightToe_End
+      parentName: Grinch:RightToeBase
+      position: {x: -0, y: 0.00070200005, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

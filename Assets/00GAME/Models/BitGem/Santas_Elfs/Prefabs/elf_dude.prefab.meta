@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 5e05be77574de490ba03e7d2b073c5d0
+timeCreated: 1510056912
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 105903
+  packageName: Santa's Elves
+  packageVersion: 1.0
+  assetPath: Assets/BitGem/Santas_Elfs/Prefabs/elf_dude.prefab
+  uploadId: 214848

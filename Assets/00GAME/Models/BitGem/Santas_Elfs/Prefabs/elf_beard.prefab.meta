@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 74105b5c1b5b34c6d88fe1bc6281201d
+timeCreated: 1510056915
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 105903
+  packageName: Santa's Elves
+  packageVersion: 1.0
+  assetPath: Assets/BitGem/Santas_Elfs/Prefabs/elf_beard.prefab
+  uploadId: 214848
