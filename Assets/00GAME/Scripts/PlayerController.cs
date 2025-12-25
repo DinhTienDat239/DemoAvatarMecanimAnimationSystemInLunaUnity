@@ -52,9 +52,12 @@ public class PlayerController : MonoBehaviour
     }
     void OnTriggerEnter(Collider other)
     {
-        if(other.transform.parent.tag == "Enemy" && !isAttacking){
+        if(other.transform.parent.tag == "Enemy" && !isAttacking && other.tag == "PlayerAttack"){
+            
             EnemyController enemyCtrl = other.transform.parent.GetComponent<EnemyController>();
+            if(!enemyCtrl.isPatrol) return;
             Attack();
+            enemyCtrl.Deadth();
         }
     }
 }

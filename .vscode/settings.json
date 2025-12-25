@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "P01_YieldMonk_ChristmasStealthRescue.sln"
+    "dotnet.defaultSolution": "P01_YeildMonk_ChristmasSteath.sln"
 }
