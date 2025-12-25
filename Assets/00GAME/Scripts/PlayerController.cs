@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEditor.Animations;
 using UnityEngine;
 
@@ -8,6 +9,8 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float moveSpeed = 5f;
     [SerializeField] 
     Animator animtorController;
+
+    bool isAttacking = false;
 
     // Start is called before the first frame update
     void Start()
@@ -21,6 +24,10 @@ public class PlayerController : MonoBehaviour
     }
     public void MoveByVector(Vector2 direction)
     {
+        if(isAttacking) {
+            StopMoving();
+            return;
+        }
         Vector3 moveDir = new Vector3(direction.x, 0, direction.y);
         if (moveDir.sqrMagnitude > 0.01f) // Chỉ quay nếu có hướng đi rõ ràng
         {
@@ -32,5 +39,22 @@ public class PlayerController : MonoBehaviour
     public void StopMoving()
     {
         animtorController.SetBool("Running", false);
+    }
+    public void Attack(){
+        
+        animtorController.SetTrigger("Attack");
+        isAttacking = true;
+        StartCoroutine(AttackDelay());
+    }
+    IEnumerator AttackDelay(){
+        yield return new WaitForSeconds(2f);
+        isAttacking = false;
+    }
+    void OnTriggerEnter(Collider other)
+    {
+        if(other.transform.parent.tag == "Enemy" && !isAttacking){
+            EnemyController enemyCtrl = other.transform.parent.GetComponent<EnemyController>();
+            Attack();
+        }
     }
 }
