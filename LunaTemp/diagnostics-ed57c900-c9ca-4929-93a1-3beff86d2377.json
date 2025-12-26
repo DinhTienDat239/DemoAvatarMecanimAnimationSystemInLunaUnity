@@ -1,0 +1,68 @@
+{
+    "BuildID": "ed57c900-c9ca-4929-93a1-3beff86d2377",
+    "Command": "project:re",
+    "ProjectID": "22a991bcfe3a513409a28e0e073262ea",
+    "ProjectStateHash": "6933e39af9be7b3bb21cf7c979d05fc592ef96bd64279396c3eb87923bff7dcc",
+    "StageCompletedAt": 2,
+    "EarliestFatalError": 0,
+    "StartTime": 1766739504235,
+    "EndTime": 1766739509700,
+    "PlaygroundUserID": 22377,
+    "OperatingSystem": "win32",
+    "TargetPlatform": "develop",
+    "UnityVersion": "2022.3.43f1\r",
+    "LunaVersion": "7.0.0",
+    "LogCount": 2,
+    "Logs": [
+        {
+            "LogID": "8477685b-a66a-4afa-8a10-fa39866a368e",
+            "Timestamp": 1766739509184,
+            "Stage": 1,
+            "Severity": 1,
+            "ErrorType": 0,
+            "ErrorCode": "LP1025",
+            "Description": "ExportCollectionException: AnimationClipsCollection",
+            "Details": [
+                "Exception: ExportCollectionException\nAnimationClipsCollection\nName: mixamo.com ( Path: Assets/00GAME/Animations/Animations/Run Forward.fbx )\nAsset couldn't be serialized!",
+                "Caused by: Luna.Unity.EditorScripts.ProjectDiagnostics.MecanimSerializationException\nMecanim (Avatar) serialization error! Unfortunately we can't serialize given asset. Probably mecanim (Avatar) serialization doesn't support current Unity version. Please exclude this asset or use compatible Unity version.",
+                "Caused by: System.NullReferenceException\nObject reference not set to an instance of an object"
+            ],
+            "DescriptionValues": [
+                "AnimationClipsCollection\nName: mixamo.com ( Path: Assets/00GAME/Animations/Animations/Run Forward.fbx )\nAsset couldn't be serialized!",
+                "Mecanim (Avatar) serialization error! Unfortunately we can't serialize given asset. Probably mecanim (Avatar) serialization doesn't support current Unity version. Please exclude this asset or use compatible Unity version.",
+                "Object reference not set to an instance of an object"
+            ],
+            "DetailsValues": [
+                "mixamo.com",
+                "Assets/00GAME/Animations/Animations/Run Forward.fbx"
+            ],
+            "LogCount": 1,
+            "FilePath": "",
+            "LinePosition": 0,
+            "ClassName": "",
+            "MemberName": "",
+            "Order": 0
+        },
+        {
+            "LogID": "95f7ee74-4ea7-47a4-ab37-5401d59cddb0",
+            "Timestamp": 1766739509191,
+            "Stage": 1,
+            "Severity": 0,
+            "ErrorType": 2,
+            "ErrorCode": "LP1010",
+            "Description": "Looks like a collider was scaled, this might affect performance.",
+            "Details": [
+                "Bullet",
+                "Plane"
+            ],
+            "DescriptionValues": [],
+            "DetailsValues": [],
+            "LogCount": 2,
+            "FilePath": "",
+            "LinePosition": 0,
+            "ClassName": "",
+            "MemberName": "",
+            "Order": 1
+        }
+    ]
+}

@@ -1,0 +1,68 @@
+{
+    "BuildID": "86f8ac16-bb01-4627-b9b5-d6c7565f5416",
+    "Command": "project:re",
+    "ProjectID": "22a991bcfe3a513409a28e0e073262ea",
+    "ProjectStateHash": "d45490a8f580dcd81ebf71a05e3a2dc03626b464243a65d1fe86677738511f37",
+    "StageCompletedAt": 2,
+    "EarliestFatalError": 0,
+    "StartTime": 1766739008667,
+    "EndTime": 1766739025012,
+    "PlaygroundUserID": 22377,
+    "OperatingSystem": "win32",
+    "TargetPlatform": "develop",
+    "UnityVersion": "2022.3.43f1\r",
+    "LunaVersion": "7.0.0",
+    "LogCount": 2,
+    "Logs": [
+        {
+            "LogID": "14578af0-34b7-4de3-9877-b08b0f54c9c2",
+            "Timestamp": 1766739024116,
+            "Stage": 1,
+            "Severity": 1,
+            "ErrorType": 0,
+            "ErrorCode": "LP1025",
+            "Description": "ExportCollectionException: AnimationClipsCollection",
+            "Details": [
+                "Exception: ExportCollectionException\nAnimationClipsCollection\nName: Male Standing Pose ( Path: Assets/00GAME/Animations/Animations/gnome_low1@Male Standing Pose.fbx )\nAsset couldn't be serialized!",
+                "Caused by: Luna.Unity.EditorScripts.ProjectDiagnostics.MecanimSerializationException\nMecanim (Avatar) serialization error! Unfortunately we can't serialize given asset. Probably mecanim (Avatar) serialization doesn't support current Unity version. Please exclude this asset or use compatible Unity version.",
+                "Caused by: System.NullReferenceException\nObject reference not set to an instance of an object"
+            ],
+            "DescriptionValues": [
+                "AnimationClipsCollection\nName: Male Standing Pose ( Path: Assets/00GAME/Animations/Animations/gnome_low1@Male Standing Pose.fbx )\nAsset couldn't be serialized!",
+                "Mecanim (Avatar) serialization error! Unfortunately we can't serialize given asset. Probably mecanim (Avatar) serialization doesn't support current Unity version. Please exclude this asset or use compatible Unity version.",
+                "Object reference not set to an instance of an object"
+            ],
+            "DetailsValues": [
+                "Male Standing Pose",
+                "Assets/00GAME/Animations/Animations/gnome_low1@Male Standing Pose.fbx"
+            ],
+            "LogCount": 1,
+            "FilePath": "",
+            "LinePosition": 0,
+            "ClassName": "",
+            "MemberName": "",
+            "Order": 0
+        },
+        {
+            "LogID": "aa661640-ec19-430b-9dfa-781747c0462d",
+            "Timestamp": 1766739024124,
+            "Stage": 1,
+            "Severity": 0,
+            "ErrorType": 2,
+            "ErrorCode": "LP1010",
+            "Description": "Looks like a collider was scaled, this might affect performance.",
+            "Details": [
+                "Bullet",
+                "Plane"
+            ],
+            "DescriptionValues": [],
+            "DetailsValues": [],
+            "LogCount": 2,
+            "FilePath": "",
+            "LinePosition": 0,
+            "ClassName": "",
+            "MemberName": "",
+            "Order": 1
+        }
+    ]
+}

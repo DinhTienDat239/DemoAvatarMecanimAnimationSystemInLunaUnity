@@ -1,0 +1,31 @@
+report@config:load 9.68
+Authorized using stored user info.
+report@account:authorize 14.59
+stderr: 'rm' is not recognized as an internal or external command,
+operable program or batch file.
+
+Exporting assets from Unity........
+
+Error:  . ⁫, EditorScripts, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+AnimationClipsCollection
+Name: Male Standing Pose ( Path: Assets/00GAME/Animations/Animations/Male Standing Pose.anim )
+Asset couldn't be serialized!
+  at  . ‪.  (System.Object , System.Exception ) [0x0001e] in <f209e0024b5f482a9e681f3fa78ef9da>:0 
+  at  . ‪+ .MoveNext () [0x0009b] in <f209e0024b5f482a9e681f3fa78ef9da>:0 
+  at  . ⁪.  () [0x0004c] in <f209e0024b5f482a9e681f3fa78ef9da>:0 
+  at  . ‐.  () [0x00151] in <f209e0024b5f482a9e681f3fa78ef9da>:0 
+Caused By: 
+Error: Luna.Unity.EditorScripts.ProjectDiagnostics.MecanimSerializationException, EditorScripts, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+Mecanim (Avatar) serialization error! Unfortunately we can't serialize given asset. Probably mecanim (Avatar) serialization doesn't support current Unity version. Please exclude this asset or use compatible Unity version.
+  at  . ⁫.  ( . ⁝ ) [0x00042] in <f209e0024b5f482a9e681f3fa78ef9da>:0 
+  at  . ‪+ .MoveNext () [0x00073] in <f209e0024b5f482a9e681f3fa78ef9da>:0 
+Caused By: 
+Error: System.NullReferenceException, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+Object reference not set to an instance of an object
+  at (wrapper managed-to-native) System.Runtime.InteropServices.Marshal.PtrToStructure(intptr,System.Type)
+  at System.Runtime.InteropServices.Marshal.PtrToStructure[T] (System.IntPtr ptr) [0x00000] in <1071a2cb0cb3433aae80a793c277a048>:0 
+  at  . ⁮.  (UnityEngine.AnimationClip ) [0x00067] in <f209e0024b5f482a9e681f3fa78ef9da>:0 
+  at  . ⁮.  (UnityEngine.AnimationClip ) [0x00000] in <f209e0024b5f482a9e681f3fa78ef9da>:0 
+Caused By: 
+Error: Exceptions was thrown!
+    at _0x518b08.action (C:\Users\JOYBIT User\Desktop\Workspace\Luna\7.0.0\pipeline\Jakefile.js:6:2993603)

@@ -1,0 +1,68 @@
+{
+    "BuildID": "7de47309-3158-4782-b5b9-d9aef6269070",
+    "Command": "project:build",
+    "ProjectID": "22a991bcfe3a513409a28e0e073262ea",
+    "ProjectStateHash": "c9ee73552323742e3e36b7876661c9e8718362aafe7e16e9061563c007904326",
+    "StageCompletedAt": 2,
+    "EarliestFatalError": 0,
+    "StartTime": 1766740596666,
+    "EndTime": 1766740604336,
+    "PlaygroundUserID": 22377,
+    "OperatingSystem": "win32",
+    "TargetPlatform": "develop",
+    "UnityVersion": "2022.3.62f3",
+    "LunaVersion": "7.0.0",
+    "LogCount": 2,
+    "Logs": [
+        {
+            "LogID": "a2f152cb-7dae-4d0c-883e-0fff9a1d99e7",
+            "Timestamp": 1766740603733,
+            "Stage": 1,
+            "Severity": 1,
+            "ErrorType": 0,
+            "ErrorCode": "LP1025",
+            "Description": "ExportCollectionException: AnimationClipsCollection",
+            "Details": [
+                "Exception: ExportCollectionException\nAnimationClipsCollection\nName: Idle ( Path: Assets/00GAME/Animations/Animations/Idle_0.anim )\nAsset couldn't be serialized!",
+                "Caused by: Luna.Unity.EditorScripts.ProjectDiagnostics.MecanimSerializationException\nMecanim (Avatar) serialization error! Unfortunately we can't serialize given asset. Probably mecanim (Avatar) serialization doesn't support current Unity version. Please exclude this asset or use compatible Unity version.",
+                "Caused by: System.NullReferenceException\nObject reference not set to an instance of an object"
+            ],
+            "DescriptionValues": [
+                "AnimationClipsCollection\nName: Idle ( Path: Assets/00GAME/Animations/Animations/Idle_0.anim )\nAsset couldn't be serialized!",
+                "Mecanim (Avatar) serialization error! Unfortunately we can't serialize given asset. Probably mecanim (Avatar) serialization doesn't support current Unity version. Please exclude this asset or use compatible Unity version.",
+                "Object reference not set to an instance of an object"
+            ],
+            "DetailsValues": [
+                "Idle",
+                "Assets/00GAME/Animations/Animations/Idle_0.anim"
+            ],
+            "LogCount": 1,
+            "FilePath": "",
+            "LinePosition": 0,
+            "ClassName": "",
+            "MemberName": "",
+            "Order": 0
+        },
+        {
+            "LogID": "617a8d76-c7b0-43e9-aaf4-6575a748c296",
+            "Timestamp": 1766740603753,
+            "Stage": 1,
+            "Severity": 0,
+            "ErrorType": 2,
+            "ErrorCode": "LP1010",
+            "Description": "Looks like a collider was scaled, this might affect performance.",
+            "Details": [
+                "Bullet",
+                "Plane"
+            ],
+            "DescriptionValues": [],
+            "DetailsValues": [],
+            "LogCount": 2,
+            "FilePath": "",
+            "LinePosition": 0,
+            "ClassName": "",
+            "MemberName": "",
+            "Order": 1
+        }
+    ]
+}

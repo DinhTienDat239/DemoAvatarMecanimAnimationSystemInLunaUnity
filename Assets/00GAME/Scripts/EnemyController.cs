@@ -14,6 +14,10 @@ public class EnemyController : MonoBehaviour
     GameObject PatrolPoint2;
     private float moveSpeed = 1f;
     public bool isPatrol = false;
+    [SerializeField]
+    BulletController bullet;
+    public bool shootAllow = true;
+
 
     // Start is called before the first frame update
     void Start()
@@ -46,22 +50,46 @@ public class EnemyController : MonoBehaviour
             if(isPatrol) Patrol();
         });
         patrolSequence.Play();
-    }
+    } 
+    Sequence moveSequence;
     public void MoveToTarget(Vector3 targetPos){
         animator.SetBool("Running", true);
         animator.SetBool("Walking", false);
         isPatrol = false;
         if(patrolSequence != null && patrolSequence.IsActive()) patrolSequence.Kill();
+        if(moveSequence != null) moveSequence.Kill();
         this.transform.DOKill();
         Vector3 targetPosY = new Vector3(targetPos.x, this.transform.position.y, targetPos.z);
         Vector3 moveDir = (targetPosY - this.transform.position).normalized;
-        Sequence moveSequence = DOTween.Sequence();
+        moveSequence = DOTween.Sequence();
         moveSequence.Append(this.transform.DOLookAt(targetPosY, 0.25f));
         moveSequence.Append(this.transform.DOMove(targetPosY, (targetPosY - this.transform.position).magnitude / moveSpeed).SetEase(Ease.Linear));
         moveSequence.Play();
         moveSequence.OnComplete(() => {
             Patrol();
         });
+    }
+    public void Shoot(Vector3 targetPos){
+        if(!shootAllow) return;
+        if(patrolSequence != null && patrolSequence.IsActive()) patrolSequence.Kill();
+        if(moveSequence != null) moveSequence.Kill();
+        shootAllow = false;
+        animator.SetBool("Running", false);
+        animator.SetBool("Walking", false);
+        animator.SetTrigger("Attack");
+        isPatrol = false;
+        StartCoroutine(shootDelay());
+        Vector3 targetPosY = new Vector3(targetPos.x, this.transform.position.y, targetPos.z);
+        Vector3 moveDir = (targetPosY - this.transform.position).normalized;
+        this.transform.DOLookAt(targetPosY, 0.25f);
+        BulletController b = Instantiate(bullet);
+        b.transform.position = this.transform.position;
+        b.Init(moveDir);
+        b.gameObject.SetActive(true);
+    }
+    IEnumerator shootDelay(){
+        yield return new WaitForSeconds(1f);
+        shootAllow = true;
     }
     public void Deadth(){
         animator.SetBool("Running", false);
@@ -78,12 +106,5 @@ public class EnemyController : MonoBehaviour
             this.gameObject.SetActive(false);
         });
         deathSequence.Play();
-    }
-    public void Attack(){
-        animator.SetBool("Running", false);
-        animator.SetBool("Walking", false);
-        animator.SetTrigger("Attack");
-        isPatrol = false;
-        if(patrolSequence != null && patrolSequence.IsActive()) patrolSequence.Kill();
     }
 }

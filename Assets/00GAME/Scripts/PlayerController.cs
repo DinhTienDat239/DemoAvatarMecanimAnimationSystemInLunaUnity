@@ -52,6 +52,11 @@ public class PlayerController : MonoBehaviour
     }
     void OnTriggerEnter(Collider other)
     {
+        if(other.transform.tag == "Bullet"){
+            Debug.Log("-HP");
+            return;
+        }
+        if(other.transform.parent == null) return;
         if(other.transform.parent.tag == "Enemy" && !isAttacking && other.tag == "PlayerAttack"){
             
             EnemyController enemyCtrl = other.transform.parent.GetComponent<EnemyController>();

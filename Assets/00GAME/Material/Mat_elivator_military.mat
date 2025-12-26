@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Mat_elivator_military
+  m_Shader: {fileID: 4800000, guid: 2031dc5a9d2ff624a8d32002121b92bb, type: 3}
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - DR_CEL_EXTRA_ON
+  - _CELPRIMARYMODE_SINGLE
+  - _UNITYSHADOWMODE_COLOR
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MainTex:
+        m_Texture: {fileID: 2800000, guid: e32800ea9c7217b40b1403e4742c6fd2, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Ramp:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _BumpScale: 1
+      _Cutoff: 0
+      _DetailNormalMapScale: 1
+      _DstBlend: 0
+      _FogYEnd: -85
+      _FogYStart: -10
+      _GlossMapScale: 1
+      _Glossiness: 0
+      _GlossyReflections: 1
+      _HeightFogEnd: 295.26
+      _HeightFogStart: 0
+      _Metallic: 0
+      _Mode: 0
+      _OcclusionStrength: 1
+      _Parallax: 0.08
+      _RampSmooth: 0.1
+      _RampThreshold: 0.5
+      _SmoothnessTextureChannel: 0
+      _SpecularHighlights: 1
+      _SrcBlend: 1
+      _UVSec: 0
+      _ZWrite: 1
+      __dummy__: 0
+    m_Colors:
+      _Color: {r: 1, g: 0.96962434, b: 0.9386792, a: 1}
+      _EmissionColor: {r: 1, g: 1, b: 1, a: 1}
+      _FogColor: {r: 1, g: 0.83127105, b: 0.4764151, a: 1}
+      _HColor: {r: 1, g: 0.97532654, b: 0.9198113, a: 1}
+      _HeightFogColor: {r: 0.11917052, g: 0.6476729, b: 0.9716981, a: 1}
+      _SColor: {r: 0.51731044, g: 0.55176973, b: 0.8773585, a: 1}
+  m_BuildTextureStacks: []

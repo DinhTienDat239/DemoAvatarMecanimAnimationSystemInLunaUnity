@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class EnemyVision : MonoBehaviour
@@ -17,11 +18,16 @@ public class EnemyVision : MonoBehaviour
     {
         
     }
-    void OnTriggerEnter(Collider other)
+    void OnTriggerStay(Collider other)
     {
-        if(other.tag == "Player"){
-            enemyController.MoveToTarget(other.transform.position);
-            Debug.Log("Player in vision");
+        if(other.tag == "Player" && enemyController.shootAllow){
+            enemyController.Shoot(other.transform.position);
         }
     }
+    void OnTriggerExit(Collider other){
+        if(other.tag == "Player"){
+            enemyController.MoveToTarget(other.transform.position);
+        }
+    }
+    
 }
